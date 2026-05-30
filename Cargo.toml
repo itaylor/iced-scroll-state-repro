@@ -1,0 +1,8 @@
+[package]
+name = "iced-scroll-state-repro"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+iced = "0.14"
